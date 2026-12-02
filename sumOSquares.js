@@ -12,3 +12,5 @@ function squareSum(numbers){
 
 // For example, for [1, 2, 2] it should return 9 because 
 // 1 squared plus 2 squared plus 2 squared = 9
+
+//
